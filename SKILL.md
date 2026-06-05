@@ -29,7 +29,7 @@ If `~/LifeContext` is not available, ask for the correct LifeContext path.
 
 Determine:
 
-- agent name: `agy` (or `antigravity`)
+- agent name: 统一使用 `agy`（无论当前使用的是 agy cli 还是 antigravity 客户端，日记文件名中的 agent 均固定为 agy，并在同一文件内通过 Topic 区分协作端）
 - device id: determine it before any diary write
 
 Hard rules:
